@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>DELLA SEO &amp; GEO 专属工作台 · dellahome.com</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f766e'/%3E%3Cstop offset='1' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='26'%3EDL%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="DELLA 独立站（dellahome.com）6 大 SEO 与 GEO 经营决策及执行工作台：经营结果、关键词资产、页面价值、内容生命周期、Technical SEO 健康、GEO / AI 搜索表现" />
+  <link rel="stylesheet" href="./static/css/style.css" />
+</head>
+<body>
+  <!-- End-to-End AES-256-GCM Unlock Gate -->
+  <div id="authGate" class="auth-gate">
+    <article class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-badge">DL</div>
+        <div>
+          <h1 class="auth-title">DELLA SEO &amp; GEO 专属工作台</h1>
+          <p class="auth-sub">dellahome.com · 经营结果 · 关键词资产 · 页面与内容 · 技术健康 · GEO</p>
+        </div>
+      </div>
+      <p class="auth-desc">请直接打开收到的完整专属链接（含 <code>#k=</code> 自动解锁），或在下方粘贴专属链接 / 43 位访问码。</p>
+      <form id="unlockForm" autocomplete="off">
+        <label class="field-label" for="accessCode">专属链接或访问码</label>
+        <input id="accessCode" type="password" class="input" placeholder="粘贴专属链接或 43 位访问码" autocomplete="off" spellcheck="false" required />
+        <div id="unlockError" class="auth-error hidden" role="alert"></div>
+        <button id="unlockBtn" type="submit" class="btn btn-primary btn-block">本地解密并进入 SEO 工作台</button>
+      </form>
+      <footer class="auth-foot">
+        <span>端到端 AES-256-GCM 浏览器本地解密 · GitHub 仓库零明文业务数据</span>
+      </footer>
+    </article>
+  </div>
+
+  <!-- Main Application Shell -->
+  <div id="appShell" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="btnMobileMenu" class="btn btn-ghost btn-icon mobile-only" aria-label="展开菜单">☰</button>
+        <div class="brand-badge sm">DL</div>
+        <div class="brand-text">
+          <div class="brand-title">DELLA SEO &amp; GEO 工作台 <span class="domain-chip">dellahome.com</span></div>
+          <div class="brand-meta">
+            <span id="metaWatermark">数据源水位加载中...</span>
+            <span class="dot">·</span>
+            <span id="metaSourcePill" class="intraday-pill">Enterprise MCP 实测</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Window Switcher -->
+      <div class="topbar-center">
+        <div class="period-group" id="periodSwitcher" role="group" aria-label="分析时间窗口">
+          <button class="period-btn active" data-period="mtd">12月 MTD</button>
+          <button class="period-btn" data-period="d30">近 30 天</button>
+          <button class="period-btn" data-period="q4">2026 Q4</button>
+          <button class="period-btn" data-period="nov">11月整月</button>
+          <button class="period-btn" data-period="ytd">2026 全年</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button id="btnOpenSettings" class="btn btn-sm" title="月度 SEO 目标与数据源口径说明">目标与口径</button>
+        <button id="btnExportBrief" class="btn btn-sm btn-primary-soft" title="导出 6 大模块周度 SEO 经营复盘简报">导出周报</button>
+        <button id="btnThemeToggle" class="btn btn-ghost btn-sm" title="切换浅色/深色模式">深色</button>
+      </div>
+    </header>
+
+    <div class="workspace-body">
+      <aside id="sidebar" class="sidebar" aria-label="6 大 SEO 与 GEO 模块导航">
+        <div class="sidebar-header">
+          <div class="sidebar-ws-label">SEO &amp; GEO 6 大核心看板</div>
+          <div class="sidebar-ws-desc">从自然需求获取到商业转化与 AI 引用</div>
+        </div>
+
+        <nav id="sidebarNav" class="sidebar-nav"></nav>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">核心健康速览（实时口径）</div>
+            <div id="sidebarSummary" class="sidebar-pulse">加载中...</div>
+          </div>
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">角色直达加密链接</div>
+            <div class="deep-links">
+              <button class="link-copy-btn" data-copy-mod="m1">复制「01 经营结果」链（高管/复盘）</button>
+              <button class="link-copy-btn" data-copy-mod="m2">复制「02 关键词资产」链（SEO专员）</button>
+              <button class="link-copy-btn" data-copy-mod="m3">复制「03 页面价值」链（SEO×运营）</button>
+              <button class="link-copy-btn" data-copy-mod="m4">复制「04 内容效果」链（内容团队）</button>
+              <button class="link-copy-btn" data-copy-mod="m5">复制「05 技术健康」链（技术/研发）</button>
+              <button class="link-copy-btn" data-copy-mod="m6">复制「06 GEO / AI」链（前沿增长）</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+      <main id="mainContent" class="main-content">
+        <div class="context-bar">
+          <div class="context-left">
+            <div class="context-kicker" id="pageKicker">MODULE 01</div>
+            <h1 id="pageTitle" class="page-title">SEO 经营结果看板</h1>
+            <span id="pageSubtitle" class="page-subtitle"></span>
+          </div>
+          <div class="context-right" id="pageControls"></div>
+        </div>
+
+        <div id="viewRoot" class="view-root"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Detail Modal (Drill-down / Inline Editors / Prompt Check Log) -->
+  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" class="modal-title">详情</h2>
+          <div id="modalSubtitle" class="modal-sub"></div>
+        </div>
+        <button id="btnCloseModal" class="btn btn-ghost btn-sm">关闭 ✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Targets & Data Methodology Drawer -->
+  <div id="settingsDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 class="modal-title">SEO 月度目标与数据源口径</h2>
+          <div class="modal-sub">修改目标后保存在本机浏览器并即时重算进度条与决策诊断</div>
+        </div>
+        <button id="btnCloseSettings" class="btn btn-ghost btn-sm">关闭 ✕</button>
+      </div>
+      <div class="drawer-body">
+        <form id="settingsForm">
+          <div class="drawer-section">
+            <h3>DELLA 独立站 SEO 月度目标设定</h3>
+            <div class="form-grid">
+              <div class="form-row">
+                <label class="field-label" for="cfgOrgClicks">月度自然点击目标 (Clicks)</label>
+                <input id="cfgOrgClicks" type="number" step="500" class="input" />
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="cfgNonBrandShare">非品牌点击占比目标 (%)</label>
+                <input id="cfgNonBrandShare" type="number" step="1" class="input" />
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="cfgOrgRevenue">月度自然归因营收目标 (USD)</label>
+                <input id="cfgOrgRevenue" type="number" step="5000" class="input" />
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="cfgOrgRevShare">自然搜索销售额占比目标 (%)</label>
+                <input id="cfgOrgRevShare" type="number" step="1" class="input" />
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="cfgTop10Kw">首页 Top 10 关键词数目标</label>
+                <input id="cfgTop10Kw" type="number" step="100" class="input" />
+              </div>
+              <div class="form-row">
+                <label class="field-label" for="cfgMonthlyPosts">月度新发 / 翻新内容数目标</label>
+                <input id="cfgMonthlyPosts" type="number" step="1" class="input" />
+              </div>
+            </div>
+          </div>
+          <div class="drawer-actions">
+            <button type="submit" class="btn btn-primary">保存目标并重算</button>
+            <button type="button" id="btnResetSettings" class="btn">恢复默认</button>
+          </div>
+        </form>
+
+        <div class="drawer-section" style="margin-top:22px;">
+          <h3>各数据源最新水位（美西 PT）</h3>
+          <div id="watermarkSummary" class="watermark-list"></div>
+        </div>
+
+        <div class="drawer-section" style="margin-top:20px;">
+          <h3>口径与局限透明声明</h3>
+          <div id="methodologyList" class="method-notes"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="./static/vendor/echarts.min.js"></script>
+  <script src="./static/js/charts.js"></script>
+  <script src="./static/js/m1_results.js"></script>
+  <script src="./static/js/m2_keywords.js"></script>
+  <script src="./static/js/m3_pages.js"></script>
+  <script src="./static/js/m4_content.js"></script>
+  <script src="./static/js/m5_tech.js"></script>
+  <script src="./static/js/m6_geo.js"></script>
+  <script src="./static/js/app.js"></script>
+</body>
+</html>
